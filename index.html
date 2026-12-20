@@ -204,6 +204,49 @@ h1{background:linear-gradient(90deg,#fff,var(--a));-webkit-background-clip:text;
 .qo .cam{position:absolute;bottom:26px;left:6px;width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.3);display:grid;place-items:center;font-size:13px}
 .qo .i3{width:40px;height:40px;vertical-align:middle}.qo.fs .i3{width:40px}
 img.i3.wi{filter:drop-shadow(0 3px 3px rgba(0,0,0,.35)) saturate(1.1)}
+
+.rail{display:none}
+@media(min-width:1000px){.rail{display:flex;flex-direction:column;gap:4px;position:fixed;left:14px;top:50%;transform:translateY(-50%);z-index:40;padding:12px 8px;border-radius:30px;background:linear-gradient(160deg,rgba(255,255,255,.22),rgba(255,255,255,.06));border:1px solid rgba(255,255,255,.3);-webkit-backdrop-filter:blur(26px);backdrop-filter:blur(26px);box-shadow:0 18px 50px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.4);max-height:92vh;overflow:auto}
+.rail .rl{text-align:center;font-size:9px;line-height:1.2;padding:4px 2px 8px;cursor:pointer}.rail .rl span{display:block;font-size:26px}
+.rail button{all:unset;cursor:pointer;width:46px;height:46px;border-radius:18px;display:grid;place-items:center;font-size:24px;transition:.35s var(--ease)}
+.rail button:hover{background:rgba(255,255,255,.2);transform:scale(1.12)}.rail button.on{background:rgba(255,255,255,.95);box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.rail .i3{width:28px;height:28px}.app{padding-left:90px}}
+.hero2{position:relative;display:flex;align-items:flex-end;justify-content:space-between;gap:10px;min-height:210px;margin:-2px 0 12px;padding:18px 6px 8px}
+.hero2 .ptl{z-index:2}.hero2 .en{font-size:30px;font-weight:800;line-height:1.1;background:linear-gradient(90deg,#fff,var(--a));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero2 .fa{color:var(--mut);margin-top:4px}
+.hero2 .art{position:relative;width:200px;height:200px;display:grid;place-items:center;flex-shrink:0}
+.hero2 .art::before{content:"";position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle,var(--a) 0,transparent 68%);opacity:.55;filter:blur(8px);animation:glow 4s ease-in-out infinite}
+@keyframes glow{50%{transform:scale(1.15);opacity:.8}}
+.hero2 .a1{position:relative;font-size:130px;filter:drop-shadow(0 18px 18px rgba(0,0,0,.5));animation:flt 5s ease-in-out infinite}
+.hero2 .a1 .i3{width:150px;height:150px}
+.hero2 i{position:absolute;font-style:normal;font-size:22px;animation:flt 3s ease-in-out infinite}.hero2 .p1{top:6%;right:6%}.hero2 .p2{bottom:14%;left:2%;animation-delay:-1.5s}.hero2 .p3{top:30%;left:-4%;animation-delay:-.8s}
+.srch{display:flex;align-items:center;gap:8px;padding:6px 14px;border-radius:99px;background:rgba(255,255,255,.14);border:1px solid var(--bd);margin-bottom:12px}
+.srch input{background:none;border:none;padding:8px 0}
+.hub{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-top:16px}
+.hc{cursor:pointer;min-height:190px;display:flex;flex-direction:column;justify-content:flex-end}
+.hc .big3{position:absolute;top:-6px;left:-6px;font-size:80px;animation:flt 5s ease-in-out infinite;filter:drop-shadow(0 12px 10px rgba(0,0,0,.45))}
+.hc .big3 .i3{width:96px;height:96px}
+.hc b{font-size:15px}.hc small{color:var(--mut);display:block;margin:2px 0 8px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.stats .qo b{display:block;font-size:26px}
+.wk{display:flex;gap:8px;align-items:flex-end;height:90px;margin-top:8px}
+.wk div{flex:1;text-align:center;font-size:11px;cursor:pointer}
+.wk div i{display:block;border-radius:10px;background:rgba(255,255,255,.2);height:56px;margin-bottom:4px;transition:.5s var(--ease)}
+.wk div.f i{background:linear-gradient(0deg,var(--a),var(--a2));box-shadow:0 0 14px var(--a)}
+.setrow{display:flex;align-items:center;gap:12px;padding:14px;margin:8px 0;border-radius:18px;background:rgba(255,255,255,.1);cursor:pointer;transition:.3s var(--ease)}
+.setrow:hover{background:rgba(255,255,255,.22);transform:translateX(-4px)}.setrow span:first-child{font-size:22px}.setrow .t{flex:1}
+.prof{text-align:center}.prof .av{width:110px;height:110px;border-radius:50%;margin:auto;display:grid;place-items:center;font-size:56px;background:radial-gradient(circle,var(--a2),transparent 75%);border:2px solid rgba(255,255,255,.5);box-shadow:0 0 30px var(--a)}
+.prof .av .i3{width:64px;height:64px}
+@media(max-width:600px){.hero2{min-height:170px}.hero2 .art{width:150px;height:150px}.hero2 .a1 .i3{width:110px;height:110px}.hero2 .en{font-size:24px}}
+.hero2.hp{background-size:cover;background-position:center;border-radius:30px;border:1px solid var(--bd);padding:18px;box-shadow:0 16px 40px rgba(0,0,0,.35)}
+.hcam{position:absolute!important;top:10px;left:10px;z-index:3;overflow:visible!important}
+.hero2.hp{background:none;border-radius:30px;border:1px solid var(--bd);padding:18px;box-shadow:0 16px 40px rgba(0,0,0,.4);overflow:hidden;min-height:230px}
+.hero2.hp .hbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;z-index:0;filter:saturate(1.1) hue-rotate(-8deg);animation:kb 18s ease-in-out infinite alternate}
+.hero2.hp::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(25,5,50,.9),rgba(90,30,140,.35) 60%,rgba(25,5,50,.25))}
+@keyframes kb{to{transform:scale(1.12)}}
+.hero2.hp .ptl{position:relative;z-index:2;text-shadow:0 2px 12px rgba(0,0,0,.6)}.hero2.hp .art{display:none}
+.hero2.hp .fa{color:#fff}.hero2.hp .en{-webkit-text-fill-color:#fff;background:none;color:#fff}
+.hcam{z-index:5!important}
 </style></head><body>
 <div class="bg"><i></i><i></i><i></i><i></i></div>
 <div class="app">
@@ -213,16 +256,18 @@ img.i3.wi{filter:drop-shadow(0 3px 3px rgba(0,0,0,.35)) saturate(1.1)}
  <section class="view" id="v-week"></section>
  <section class="view" id="v-cal"></section>
  <section class="view" id="v-spaces"></section>
+ <section class="view" id="v-page"></section><aside class="rail" id="rail"></aside>
  <section class="view" id="v-notes"></section>
  <section class="view" id="v-goals"></section>
  <section class="view" id="v-me"></section>
 </main></div>
-<div class="sheetbg" id="sbg" onclick="moreToggle(false)"></div><div class="sheet" id="sheet"></div><div class="tabs" id="tabs"></div><input type="file" id="pf" accept="image/*" hidden><input type="file" id="pf2" accept="image/*" hidden><div class="toast" id="toast"></div>
+<div class="sheetbg" id="sbg" onclick="moreToggle(false)"></div><div class="sheet" id="sheet"></div><div class="tabs" id="tabs"></div><input type="file" id="pf" accept="image/*" hidden><input type="file" id="pf2" accept="image/*" hidden><input type="file" id="pf3" accept="image/*" hidden><div class="toast" id="toast"></div>
 <script>
 const $=s=>document.querySelector(s),uid=()=>Math.random().toString(36).slice(2,9);
 
 const FL={"💊": "Pill", "👟": "Running shoe", "🏃": "Running shoe", "💗": "Growing heart", "🧠": "Brain", "💼": "Briefcase", "☀️": "Sun", "📅": "Calendar", "🗓": "Spiral calendar", "🪷": "Lotus", "🎯": "Bullseye", "📝": "Memo", "👤": "Bust in silhouette", "🔥": "Fire", "✅": "Check mark button", "🎌": "Crossed flags", "📌": "Pushpin", "⏰": "Alarm clock", "💧": "Droplet", "🌈": "Rainbow", "⚡": "High voltage", "🍅": "Tomato", "💌": "Love letter", "🌙": "Crescent moon", "🫧": "Bubbles", "😞": "Disappointed face", "😕": "Confused face", "😐": "Neutral face", "🙂": "Slightly smiling face", "🤩": "Star-struck", "🩺": "Stethoscope", "✨": "Sparkles", "💻": "Laptop", "🌍": "Globe showing Europe-Africa", "🎨": "Artist palette", "🧘": "Lotus", "💜": "Purple heart", "🌟": "Glowing star", "⭐": "Star", "🍎": "Red apple", "🥗": "Green salad", "🚶": "Footprints", "💆": "Lotion bottle", "🧴": "Lotion bottle", "🦷": "Tooth", "📞": "Telephone receiver", "✍️": "Memo", "🎧": "Headphone", "🧹": "Broom", "🐕": "Dog", "🗣️": "Speaking head", "🍵": "Teacup without handle", "🥛": "Glass of milk", "💄": "Lipstick", "🛁": "Bathtub", "🌿": "Herb", "🎹": "Musical keyboard", "✈️": "Airplane", "💰": "Money bag", "🏋️": "Trophy", "☕": "Hot beverage", "😴": "Sleeping face", "📖": "Open book", "🥤": "Cup with straw", "🗑": "Wastebasket", "🎉": "Party popper", "❤️": "Red heart", "💖": "Sparkling heart", "🌸": "Cherry blossom", "🌱": "Seedling", "💪": "Trophy", "👪": "House"};
 const FB='https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/';
+Object.assign(FL,{'🎬':'Clapper board','🍿':'Popcorn','🎞️':'Film frames','📜':'Scroll','🏰':'Castle','🧚':'Fairy','💉':'Syringe','🔬':'Microscope','🧪':'Test tube','🗂':'Card index dividers','📚':'Books','🎻':'Violin','🏺':'Amphora','📓':'Notebook','📕':'Closed book','🖌️':'Paintbrush','🎵':'Musical note','🐍':'Snake','🤖':'Robot','🧩':'Puzzle piece','🗺️':'World map','🔑':'Key','💬':'Speech balloon','🎓':'Graduation cap','🏆':'Trophy','🍽️':'Fork and knife with plate','🥦':'Broccoli','⚙️':'Gear','🔔':'Bell','🔒':'Locked','ℹ️':'Information','🚪':'Door','💍':'Ring','🏠':'House','🦋':'Butterfly','🌹':'Rose','🧬':'Dna','🫀':'Anatomical heart','💆':'Lotion bottle'});
 const BAD=new Set();let FR;
 function mkFR(){FR=new RegExp(Object.keys(FL).filter(k=>!BAD.has(k)).sort((a,b)=>b.length-a.length).map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|'),'g')}mkFR();
 function fsrc(e){const n=FL[e];return FB+encodeURIComponent(n)+'/3D/'+encodeURIComponent(n.toLowerCase().replace(/ /g,'_'))+'_3d.png'}
@@ -262,12 +307,14 @@ function ring(p,sz=110){const r=sz/2-9,c=2*Math.PI*r;
  return `<div class="ring" style="width:${sz}px;height:${sz}px"><svg width="${sz}" height="${sz}"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#ffb6e6"/></linearGradient></defs><circle cx="${sz/2}" cy="${sz/2}" r="${r}" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="10"/><circle class="circle" cx="${sz/2}" cy="${sz/2}" r="${r}" fill="none" stroke="url(#g)" stroke-width="10" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c*(1-p)}"/></svg><span>${Math.round(p*100)}٪</span></div>`}
 function renderNav(){const h=NAV.map(n=>`<button class="${view===n[0]?'on':''}" onclick="go('${n[0]}')"><span>${n[1]}</span>${n[2]}</button>`).join('');
  $('#nav').innerHTML=`<div class="logo"><b>✨</b>پلنر ${S.year.toLocaleString('fa-IR',{useGrouping:false})}</div>`+h;
+ const RL=[['today','☀️','خانه'],...Object.keys(PG).map(k=>[k,PG[k].ic,PG[k].fa]),['cal','🗓','تقویم'],['me','⚙️','تنظیمات']];
+ $('#rail').innerHTML=`<div class="rl" onclick="go('today')"><span>🪷</span><b>Dream<br>Planner</b></div>`+RL.map(r=>`<button title="${r[2]}" class="${view===r[0]?'on':''}" onclick="go('${r[0]}')"><span>${r[1]}</span></button>`).join('');
  const DOCK=['today','cal','spaces','goals'],MORE=['week','notes','me'];
- $('#tabs').innerHTML=DOCK.map(k=>{const n=NAV.find(x=>x[0]===k);return `<button class="${view===k?'on':''}" onclick="go('${k}')"><span>${n[1]}</span>${n[2]}</button>`}).join('')+`<button class="${MORE.includes(view)?'on':''}" onclick="moreToggle()"><span>${MORE.includes(view)?NAV.find(x=>x[0]===view)[1]:'⋯'}</span>${MORE.includes(view)?NAV.find(x=>x[0]===view)[2]:'بیشتر'}</button>`;
+ $('#tabs').innerHTML=DOCK.map(k=>{const n=NAV.find(x=>x[0]===k);return `<button class="${view===k||(k==='spaces'&&PG[view])?'on':''}" onclick="go('${k}')"><span>${n[1]}</span>${n[2]}</button>`}).join('')+`<button class="${MORE.includes(view)?'on':''}" onclick="moreToggle()"><span>${MORE.includes(view)?NAV.find(x=>x[0]===view)[1]:'⋯'}</span>${MORE.includes(view)?NAV.find(x=>x[0]===view)[2]:'بیشتر'}</button>`;
  $('#sheet').innerHTML=MORE.map(k=>{const n=NAV.find(x=>x[0]===k);return `<button onclick="go('${k}')"><span>${n[1]}</span>${n[2]}</button>`}).join('')}
 function moreToggle(f){if(f===undefined&&$('#sheet').classList.contains('pk')){$('#sheet').classList.remove('pk');renderNav()}const o=f===undefined?!$('#sheet').classList.contains('on'):f;$('#sheet').classList.toggle('on',o);$('#sbg').classList.toggle('on',o)}
-function go(v){moreToggle(false);window.scrollTo({top:0,behavior:'smooth'});view=v;document.querySelectorAll('.view').forEach(e=>e.classList.remove('on'));$('#v-'+v).classList.add('on');renderNav();render()}
-function render(){({today:rToday,week:rWeek,cal:rCal,spaces:rSpaces,notes:rNotes,goals:rGoals,me:rMe})[view]();document.documentElement.style.setProperty('--a',S.accent)}
+function go(v,nohash){if(!NAV.some(n=>n[0]===v)&&!PG[v])v='today';moreToggle(false);if(!nohash&&location.hash!=='#'+v)history.replaceState(null,'','#'+v);window.scrollTo({top:0,behavior:'smooth'});view=v;document.querySelectorAll('.view').forEach(e=>e.classList.remove('on'));$('#v-'+(PG[v]?'page':v)).classList.add('on');renderNav();render()}
+function render(){(({today:rToday,week:rWeek,cal:rCal,spaces:rHub,notes:rNotes,goals:rGoals,me:rMe})[view]||(()=>rPage(view)))();document.documentElement.style.setProperty('--a',S.accent)}
 
 const JM=['فروردین','اردیبهشت','خرداد','تیر','مرداد','شهریور','مهر','آبان','آذر','دی','بهمن','اسفند'];
 const JF={'1-1':'نوروز','1-2':'نوروز','1-3':'نوروز','1-4':'نوروز','1-12':'روز جمهوری اسلامی','1-13':'سیزده‌به‌در','3-14':'رحلت امام خمینی','3-15':'قیام ۱۵ خرداد','11-22':'پیروزی انقلاب اسلامی','12-29':'ملی شدن صنعت نفت'};
@@ -383,6 +430,59 @@ function pickOpen(){const s=$('#sheet');s.classList.add('pk');s.innerHTML=SUG.ma
 function pickAdd(t,n,w){S.tapObjs.push({id:uid(),n,t,...(w===1?{}:{})});save();moreToggle(false);setTimeout(()=>{$('#sheet').classList.remove('pk');renderNav()},400);rToday();toast('اضافه شد ✨')}
 document.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const c=e.target.closest&&e.target.closest('.card');if(!c)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.setProperty('--ry',(x*8)+'deg');c.style.setProperty('--rx',(-y*8)+'deg')});
 document.addEventListener('pointerout',e=>{const c=e.target.closest&&e.target.closest('.card');if(c){c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')}});
+
+const PG={study:{ic:'🩺',en:'Medical Study Room',fa:'اتاق مطالعه پزشکی'},beauty:{ic:'✨',en:'Aesthetic Academy',fa:'آکادمی زیبایی'},code:{ic:'💻',en:'Programming & AI',fa:'برنامه‌نویسی و هوش مصنوعی'},lang:{ic:'🌍',en:'Language Studio',fa:'زبان انگلیسی و اسپانیایی'},creative:{ic:'🎨',en:'Creative Studio',fa:'هنر و کتاب'},health:{ic:'🧘',en:'Health & Wellness',fa:'تغذیه، ورزش و یوگا'},journal:{ic:'📖',en:'Journal & Mood Tracker',fa:'ژورنال و خلق‌وخو'},projects:{ic:'🎯',en:'Goals & Projects',fa:'اهداف و پروژه‌ها'},life:{ic:'💜',en:'Personal Life',fa:'زندگی شخصی'},library:{ic:'📚',en:'Library',fa:'کتابخانه'},movies:{ic:'🎬',en:'Movies & Series',fa:'فیلم‌ها و سریال‌ها'}};
+const I=(t,p)=>({id:uid(),t,p});const TL=(e,t)=>({e,t,n:0});
+const PGD=()=>({
+ study:{lt:'دروس من',items:[I('ADA 2026 Diabetes',78),I('Hypertension Guideline 2025',60),I('Septic Shock',42),I('Embolism',90)],tiles:[TL('🗂','فلش‌کارت'),TL('✅','تست‌ها'),TL('📝','خلاصه‌ها'),TL('📚','منابع')]},
+ beauty:{lt:'دوره‌ها',search:1,items:[I('Botox & Neurotoxin',30),I('Dermal Fillers',20),I('MD Codes',10),I('Skin Boosters',15),I('Anatomy',40),I('Lasers',5)],tiles:[TL('💉','Botox'),TL('🧴','Skin Boosters'),TL('🫀','Anatomy'),TL('🔬','Lasers')]},
+ code:{lt:'پروژه‌های من',items:[I('Medical Agent',70),I('Python Basics',100),I('Data Analysis',65),I('Web Development',30)],tiles:[TL('🐍','Python'),TL('🤖','AI'),TL('🧩','FastMCP'),TL('💼','Projects')]},
+ lang:{lt:'زبان‌های من',items:[I('English B1 → IELTS',70),I('Español A2 → B1',35)],st:{w:30,m:15,g:2},tiles:[]},
+ creative:{lt:'کتاب‌های من',items:[I('Mythology',40),I('کتاب بعدی',0)],tiles:[TL('🎨','نقاشی و طراحی'),TL('📖','مطالعه کتاب'),TL('🏺','اسطوره‌شناسی'),TL('🎵','موسیقی')]},
+ health:{lt:'عادت‌های سلامت',items:[],tiles:[TL('🏆','ورزش'),TL('🌿','یوگا'),TL('🥦','تغذیه سالم')],cal:{v:1250,g:2000},wk:[0,0,0,0,0,0,0]},
+ journal:{items:[],tiles:[]},
+ projects:{lt:'پروژه‌های فعال',chk:1,items:[{id:uid(),t:'PhD in 2028',d:1},{id:uid(),t:'Oman GP Practice',d:1},{id:uid(),t:'Perfect Skin & Hair',d:1},{id:uid(),t:'Travel the World',d:1}],tiles:[]},
+ library:{lt:'کتاب‌های من',search:1,items:[I('Mythology',40),I('Alice in Wonderland',100),I('Pride and Prejudice',20),I('کتاب بعدی',0)],tiles:[TL('📖','در حال خواندن'),TL('📚','می‌خواهم بخوانم'),TL('📜','نقل‌قول‌ها'),TL('🏆','تمام‌شده‌ها')]},
+ movies:{lt:'لیست تماشا',search:1,chk:1,items:[{id:uid(),t:'Spirited Away',d:0},{id:uid(),t:'Howl\'s Moving Castle',d:0},{id:uid(),t:'Harry Potter',d:0},{id:uid(),t:'The Lord of the Rings',d:0}],tiles:[TL('🍿','امشب می‌بینم'),TL('🎞️','سریال‌ها'),TL('🏰','فانتزی'),TL('🦋','انیمه')]},
+ life:{lt:'زندگی من',items:[I('زمان با همسر',85),I('مدیریت مالی',72),I('سفر و تفریح',60)],tiles:[]}});
+function pgd(k){if(!S.pg){S.pg=PGD();save()}if(!S.pg[k])S.pg[k]=PGD()[k];return S.pg[k]}
+
+let _hk=null;
+function heroPick(k){_hk=k;const f=$('#pf3');f.value='';f.click()}
+function heroDel(k){delete S.hero[k];save();rPage(k)}
+document.addEventListener('change',e=>{if(e.target.id!=='pf3'||!e.target.files[0])return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const W=700,k=Math.min(1,W/im.width),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);S.hero=S.hero||{};try{S.hero[_hk]=c.toDataURL('image/jpeg',.78);save();rPage(_hk);toast('عکس گذاشته شد 🖼')}catch(x){toast('حجم عکس زیاد است')}};im.src=r.result};r.readAsDataURL(e.target.files[0])});
+const WM=n=>'https://commons.wikimedia.org/wiki/Special:FilePath/'+n+'?width=900';
+const DEFH={library:WM('Rackham_Alice.jpg'),beauty:WM('Arthur_Rackham_Rapunzel.jpg'),movies:WM('The_Enchanted_Castle.jpg'),projects:WM('The_Enchanted_Castle.jpg'),creative:WM('Arthur_Rackham_Snow_White.jpg'),life:WM('Arthur_Rackham_Frog_Prince.jpg'),lang:WM('Arthur_Rackham_Little_Red_Riding_Hood.jpg')};
+function hero(k){const g=PG[k],mine=S.hero&&S.hero[k],src=mine||DEFH[k];
+ return `<div class="hero2 ${src?'hp':''}">${src?`<img class="hbg" referrerpolicy="no-referrer" src="${src}" onerror="this.parentNode.classList.remove('hp');this.remove()">`:''}<button class="ib hcam" onclick="heroPick('${k}')" title="عکس بالای صفحه">📷</button>${mine?`<button class="ib hcam" style="left:46px" onclick="heroDel('${k}')">✕</button>`:''}<div class="ptl"><div class="en">${g.en}</div><div class="fa">${g.fa}</div></div><div class="art"><span class="a1">${g.ic}</span><i class="p1">✨</i><i class="p2">🦋</i><i class="p3">✨</i></div></div>`}
+function pgAvg(k){const d=pgd(k);if(!d.items.length)return 0;return Math.round(d.items.reduce((s,i)=>s+(d.chk?(i.d?100:0):i.p),0)/d.items.length)}
+function rHub(){$('#v-spaces').innerHTML=`<h1>فضاهای من 🪷</h1><div class="sub">هر فضا یک صفحه جدا دارد.</div><div class="hub">${Object.keys(PG).map((k,i)=>`<div class="card hc" style="animation-delay:${i*.05}s" onclick="go('${k}')"><div class="big3">${PG[k].ic}</div><b>${PG[k].en}</b><small>${PG[k].fa}</small><div class="bar"><i style="width:${pgAvg(k)}%"></i></div></div>`).join('')}</div>`}
+function pgItems(k){const d=pgd(k);
+ return `<div class="card" style="margin-top:12px"><div class="ch"><h2>${d.lt}</h2><span class="sp"></span><button class="ib" onclick="pgAdd('${k}')">+</button></div>${d.search?`<div class="srch">🔎<input placeholder="جستجو…" oninput="pgFilter(this)"></div>`:''}
+ ${d.items.map(it=>d.chk?`<div class="it ${it.d?'d':''} pr2" data-s="${esc(it.t.toLowerCase())}" onclick="pgChk('${k}','${it.id}')"><span class="ck">✓</span><span class="t">${esc(it.t)}</span><span class="x" onclick="event.stopPropagation();pgRm('${k}','${it.id}')">🗑</span></div>`:`<div class="pr" data-s="${esc(it.t.toLowerCase())}" onclick="pgBump('${k}','${it.id}')"><div class="t">${esc(it.t)}<div class="bar"><i style="width:${it.p}%"></i></div></div><div class="mini" style="--pc:${it.p}%"><span>${it.p.toLocaleString('fa-IR')}</span></div><span onclick="event.stopPropagation();pgRm('${k}','${it.id}')" style="opacity:.6">🗑</span></div>`).join('')||'<div class="sub">با + اضافه کن</div>'}</div>`}
+function pgTiles(k){const d=pgd(k);if(!d.tiles.length)return '';return `<div class="card" style="margin-top:12px"><div class="qt">${d.tiles.map((t,i)=>`<div class="qo" onclick="pgTile('${k}',${i},event)"><div class="em">${t.e}</div><small>${esc(t.t)}</small>${t.n?`<span class="n">${t.n.toLocaleString('fa-IR')}</span>`:''}</div>`).join('')}</div></div>`}
+function pgExtra(k){const d=pgd(k),kk=dk(new Date());
+ if(k==='lang'){const s=d.st,p=Math.min(100,Math.round((s.w/40+s.m/20+s.g/3)/3*100));return `<div class="card" style="margin-top:12px;text-align:center">${ring(p/100,140)}<div style="margin-top:6px;font-weight:700">یادگیری امروز</div><div class="stats">${[['w','لغات جدید',1],['m','دقیقه مکالمه',5],['g','گرامر',1]].map(x=>`<div class="qo" onclick="langTap('${x[0]}',${x[2]})"><b>${s[x[0]].toLocaleString('fa-IR')}</b><small>${x[1]}</small></div>`).join('')}</div><div class="row"><button class="btn" style="flex:1" onclick="langGo()">▶ تمرین امروز را شروع کن</button></div></div>`}
+ if(k==='health'){const c=d.cal,p=Math.min(1,c.v/c.g);return `<div class="card" style="margin-top:12px"><div class="ch"><span class="ic">🍽️</span><h2>کالری مصرفی</h2></div><div class="hero" style="justify-content:center">${ring(p,120)}<div><div style="font-size:24px;font-weight:800">${c.v.toLocaleString('fa-IR')} / ${c.g.toLocaleString('fa-IR')}</div><div class="row"><button class="btn g" onclick="calAdd(-100)">−۱۰۰</button><button class="btn" onclick="calAdd(100)">+۱۰۰</button><button class="btn g" onclick="calAdd(300)">+۳۰۰</button></div></div></div></div>
+ <div class="card" style="margin-top:12px"><div class="ch"><span class="ic">💪</span><h2>برنامه ورزشی هفته</h2></div><div class="wk">${['ش','ی','د','س','چ','پ','ج'].map((x,i)=>`<div class="${d.wk[i]?'f':''}" onclick="wkTog(${i})"><i></i>${x}</div>`).join('')}</div></div>`}
+ if(k==='journal'){const m=S.mood[kk];S.jr=S.jr||{};return `<div class="card" style="margin-top:12px"><div class="ch"><h2>امروز چطور بودی؟</h2></div><div class="moods">${['😞','😕','😐','🙂','🤩'].map((e,i)=>`<span class="${m===i?'s':''}" onclick="setMood(${i});rPage('journal')">${e}</span>`).join('')}</div></div>
+ <div class="card" style="margin-top:12px"><div class="ch"><span class="ic">📓</span><h2>یادداشت امروز</h2></div><textarea rows="5" placeholder="امروز چه اتفاقی افتاد؟ بابت چی سپاسگزارم؟" oninput="S.jr['${kk}']=this.value;save()">${esc(S.jr[kk]||'')}</textarea></div>
+ <div class="card" style="margin-top:12px"><div class="ch"><h2>نمودار خلق‌وخو</h2></div>${moodChart()}</div>`}
+ if(k==='projects'){return `<div class="card" style="margin-top:12px;text-align:center">${ring(pgAvg(k)/100,130)}<div style="margin-top:6px;font-weight:700">پیشرفت کلی</div></div>`}
+ if(k==='life'){return `<div class="row"><button class="btn" style="flex:1" onclick="pgAdd('life')">＋ برنامه‌ریزی آخر هفته</button></div>`}
+ return ''}
+function rPage(k){const el=$('#v-page');
+ el.innerHTML=hero(k)+(k==='journal'||k==='health'||k==='lang'||k==='projects'?'':'')+(k==='lang'?pgItems(k)+pgExtra(k):k==='journal'?pgExtra(k):k==='health'?pgTiles(k)+pgExtra(k):k==='projects'?pgExtra(k)+pgItems(k):k==='life'?pgItems(k)+pgExtra(k):pgItems(k)+pgTiles(k))}
+function pgFilter(i){const q=i.value.trim().toLowerCase();document.querySelectorAll('#v-page .pr,#v-page .pr2').forEach(r=>r.style.display=r.dataset.s.includes(q)?'':'none')}
+function pgBump(k,id){const it=pgd(k).items.find(x=>x.id===id);it.p=it.p>=100?0:Math.min(100,it.p+10);save();rPage(k);if(it.p===100){toast('🎉 تمام شد!');confetti()}}
+function pgChk(k,id){const it=pgd(k).items.find(x=>x.id===id);it.d=it.d?0:1;save();rPage(k);if(it.d)confetti()}
+function pgAdd(k){const t=prompt('عنوان؟');if(!t)return;const d=pgd(k);d.items.push(d.chk?{id:uid(),t,d:0}:I(t,0));save();rPage(k)}
+function pgRm(k,id){const d=pgd(k);d.items=d.items.filter(x=>x.id!==id);save();rPage(k)}
+function pgTile(k,i,e){pgd(k).tiles[i].n++;save();const f=document.createElement('div');f.className='fl';f.textContent='+۱';f.style.left=e.clientX+'px';f.style.top=(e.clientY-20)+'px';document.body.appendChild(f);setTimeout(()=>f.remove(),1000);rPage(k)}
+function langTap(x,n){pgd('lang').st[x]+=n;save();rPage('lang')}
+function langGo(){pgd('lang').st={w:pgd('lang').st.w+10,m:pgd('lang').st.m+10,g:pgd('lang').st.g+1};save();confetti();toast('آفرین! 🌟');rPage('lang')}
+function calAdd(n){const c=pgd('health').cal;c.v=Math.max(0,c.v+n);save();rPage('health')}
+function wkTog(i){const w=pgd('health').wk;w[i]=w[i]?0:1;save();rPage('health')}
 function rToday(){if(!S.spaces){S.spaces=DSP();save()}const k=dk(cur),L=S.log[k]||{},st=stat(cur),h=new Date().getHours();
  const gr=h<12?'صبح بخیر':h<18?'ظهر بخیر':'عصر بخیر';
  const wt=S.water[k]||0,md=S.mood[k];
@@ -442,7 +542,12 @@ function delArea(id){S.areas=S.areas.filter(a=>a.id!==id);save();rGoals()}
 function addGoal(){const t=$('#gt').value.trim();if(!t)return;S.goals.push({id:uid(),t,a:$('#ga').value,p:0});save();rGoals()}
 function setGoal(id,v){S.goals.find(g=>g.id===id).p=+v;save();rGoals()}
 function delGoal(id){S.goals=S.goals.filter(g=>g.id!==id);save();rGoals()}
-function rMe(){$('#v-me').innerHTML=`<h1>من 👤</h1><div class="grid"><div class="card"><div class="ch"><h2>تنظیمات</h2></div>
+function rMe(){$('#v-me').innerHTML=`<div class="hero2"><div class="ptl"><div class="en">Settings</div><div class="fa">تنظیمات و بکاپ‌گیری</div></div><div class="art"><span class="a1">⚙️</span><i class="p1">✨</i><i class="p2">🦋</i></div></div><div class="grid"><div class="card prof" style="grid-column:1/-1"><div class="av">👤</div><h2 style="margin-top:10px">${esc(S.name||'اسم خودت را بنویس')}</h2><div class="sub">Dream Big ♡</div>
+ <div class="setrow" onclick="document.querySelector('#v-me input').focus()"><span>👤</span><span class="t">اطلاعات شخصی</span><span>›</span></div>
+ <div class="setrow" onclick="Notification.requestPermission().then(r=>toast(r==='granted'?'اعلان‌ها روشن شد 🔔':'اعلان‌ها مجاز نشد'))"><span>🔔</span><span class="t">تنظیمات اعلان‌ها</span><span>›</span></div>
+ <div class="setrow" onclick="setTheme(S.theme==='purple'?'pink':'purple')"><span>🎨</span><span class="t">انتخاب تم</span><span>›</span></div>
+ <div class="setrow" onclick="exp()"><span>🔒</span><span class="t">پشتیبان‌گیری و بازیابی</span><span>›</span></div>
+ <div class="setrow" onclick="toast('Dream Planner ✨')"><span>ℹ️</span><span class="t">درباره برنامه</span><span>›</span></div></div><div class="card"><div class="ch"><h2>تنظیمات</h2></div>
  <div class="sl"><label>اسم تو</label><input value="${esc(S.name)}" oninput="S.name=this.value;save()"></div>
  <div class="sl"><label>سال برنامه</label><input type="number" value="${S.year}" onchange="S.year=+this.value;save();renderNav()"></div>
  <div class="sl"><label>هدف آب (لیوان)</label><input type="number" min="1" max="20" value="${S.waterGoal}" onchange="S.waterGoal=+this.value;save()"></div>
@@ -452,12 +557,12 @@ function rMe(){$('#v-me').innerHTML=`<h1>من 👤</h1><div class="grid"><div cl
  <div class="sl"><label>رنگ اصلی</label><input type="color" value="${S.accent}" oninput="S.accent=this.value;save();render()" style="height:44px;padding:4px"></div></div>
  <div class="card"><div class="ch"><h2>بخش‌های روزانه</h2></div>${S.cards.map(c=>`<div class="it"><span>${c.icon}</span><span class="t">${esc(c.title)}</span><span onclick="delCard('${c.id}')" style="cursor:pointer">🗑</span></div>`).join('')}<div class="row"><button class="btn" onclick="newCard();rMe()">＋ بخش تازه</button></div></div>
  <div class="card" style="grid-column:1/-1"><div class="ch"><span class="ic">🎨</span><h2>آیکون‌های من</h2></div><div class="sub" style="margin-bottom:10px">روی هر آیکون بزن و عکس یا آیکون دلخواهت را (PNG شفاف بهتر است) جایگزین کن.</div><div class="qt" style="grid-template-columns:repeat(auto-fill,minmax(64px,1fr))">${ICONS_UI.map(e=>`<div class="qo" style="padding:10px 0;font-size:34px;line-height:1.2" onclick="iconPick('${e}')">${e}</div>`).join('')}</div><div class="row"><button class="btn g" onclick="iconReset()">بازگشت به پیش‌فرض</button></div></div>
- <div class="card"><div class="ch"><h2>پشتیبان‌گیری</h2></div><div class="row"><button class="btn" onclick="exp()">⬇️ خروجی</button><button class="btn g" onclick="$('#imp').click()">⬆️ ورودی</button><input type="file" id="imp" hidden accept=".json" onchange="imp(this.files[0])"></div><div class="sub" style="margin-top:10px;font-size:11px">تصاویر سه‌بعدی: Fluent Emoji © Microsoft (MIT)، withicons (MIT)، بارگذاری از jsDelivr.</div><div class="sub" style="margin-top:10px">داده‌ها فقط روی همین دستگاه ذخیره می‌شوند. برای انتقال بین لپ‌تاپ و گوشی از خروجی/ورودی استفاده کن.</div><div class="row"><button class="btn g" onclick="if(confirm('همه چیز پاک شود؟')){localStorage.removeItem(KEY);location.reload()}">🗑 پاک‌سازی همه</button></div></div></div>`}
+ <div class="card"><div class="ch"><h2>پشتیبان‌گیری</h2></div><div class="row"><button class="btn" onclick="exp()">⬇️ خروجی</button><button class="btn g" onclick="$('#imp').click()">⬆️ ورودی</button><input type="file" id="imp" hidden accept=".json" onchange="imp(this.files[0])"></div><div class="sub" style="margin-top:10px;font-size:11px">تصاویر فانتزی صفحه‌ها: آثار آرتور راکهام (Arthur Rackham) و کلود لورن (Claude Lorrain) در دامنه عمومی، از Wikimedia Commons.</div><div class="sub" style="margin-top:10px;font-size:11px">تصاویر سه‌بعدی: Fluent Emoji © Microsoft (MIT)، withicons (MIT)، بارگذاری از jsDelivr.</div><div class="sub" style="margin-top:10px">داده‌ها فقط روی همین دستگاه ذخیره می‌شوند. برای انتقال بین لپ‌تاپ و گوشی از خروجی/ورودی استفاده کن.</div><div class="row"><button class="btn g" onclick="if(confirm('همه چیز پاک شود؟')){localStorage.removeItem(KEY);location.reload()}">🗑 پاک‌سازی همه</button></div></div></div>`}
 function delCard(id){if(!confirm('این بخش حذف شود؟'))return;S.cards=S.cards.filter(c=>c.id!==id);save();rMe()}
 function exp(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download='planner-backup.json';a.click()}
 function imp(f){const r=new FileReader();r.onload=()=>{try{S=Object.assign({},DEF,JSON.parse(r.result));save();toast('وارد شد ✅');render()}catch(e){alert('فایل نامعتبر')}};r.readAsText(f)}
 if('Notification' in window&&Notification.permission==='default')setTimeout(()=>{},0);
 document.addEventListener('pointerdown',e=>{const t=e.target.closest('.it,.pr,.btn,.cc,.ib');if(!t)return;const r=t.getBoundingClientRect(),s=document.createElement('span');s.className='rip';const d=Math.max(r.width,r.height)/3;s.style.cssText=`width:${d}px;height:${d}px;left:${e.clientX-r.left-d/2}px;top:${e.clientY-r.top-d/2}px`;t.appendChild(s);setTimeout(()=>s.remove(),600)});
-applyTheme();go('today');
+applyTheme();window.addEventListener('hashchange',()=>go(location.hash.slice(1),true));go(location.hash.slice(1)||'today',true);
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js');
 </script></body></html>
